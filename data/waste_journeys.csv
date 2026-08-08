@@ -1,0 +1,11 @@
+item,origin_country,purchase_city,disposal_method,journey_km,final_destination,time_to_decompose,fate,icon
+Plastic Bottle,China,New York,Recycling bin,18000,Southeast Asia landfill,450 years,Never fully decomposes,🧴
+Smartphone,China (Shenzhen),London,E-waste bin,9500,"Agbogbloshie, Ghana",1000+ years,Toxins leach into soil,📱
+T-shirt (Fast Fashion),Bangladesh,Paris,Donation bin,12000,"Atacama Desert, Chile",200 years,Piles in desert visible from space,👕
+Coffee Cup,Finland (paper),San Francisco,Trash,15000,Landfill (local),30 years,Plastic lining prevents composting,☕
+Laptop Battery,Congo (cobalt) → China,Tokyo,E-waste collection,22000,"Guiyu, China",Indefinite,Acid leaches into groundwater,💻
+Sneakers,Vietnam,Berlin,General waste,9000,Incinerator or landfill,40 years,Microplastics released if burned,👟
+Food Delivery Container,Local,Any city,Trash (contaminated),0,Local landfill,500+ years (styrofoam),Food contamination prevents recycling,🥡
+Glass Bottle,Local,Any city,Recycling,500,Recycled into new glass,1 million years if landfilled,Actually recyclable infinitely ♻️,🍾
+Car Tire,Global,Houston,Specialist disposal,5000,Tire dump or cement kiln,2000 years,80% end up stockpiled,🛞
+Grocery Bag,Any,Any,Trash or ocean,Variable,Ocean gyre,500 years,Breaks into microplastics eaten by fish,🛍️
